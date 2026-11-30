@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Беспроводные наушники AirBeat",
+    "category": "audio",
+    "price": 5990,
+    "isAvailable": true,
+    "description": "Полноразмерные наушники с шумоподавлением и 40 часами работы.",
+    "imageAlt": "Синие полноразмерные наушники AirBeat",
+    "isPopular": true,
+    "specification": "До 40 часов работы"
+  },
+  {
+    "id": 2,
+    "title": "Умные часы Pulse S",
+    "category": "wearables",
+    "price": 8990,
+    "isAvailable": true,
+    "description": "AMOLED-экран, пульсометр, GPS и уведомления со смартфона.",
+    "imageAlt": "Умные часы Pulse S с зелёным экраном",
+    "isPopular": true,
+    "specification": "AMOLED-экран и GPS"
+  },
+  {
+    "id": 3,
+    "title": "Портативная колонка Boom Mini",
+    "category": "audio",
+    "price": 3490,
+    "isAvailable": true,
+    "description": "Компактная колонка с защитой от воды и мощным басом.",
+    "imageAlt": "Оранжевая портативная колонка Boom Mini",
+    "isPopular": true,
+    "specification": "Защита от воды"
+  },
+  {
+    "id": 4,
+    "title": "Внешний аккумулятор PowerCell",
+    "category": "accessories",
+    "price": 2490,
+    "isAvailable": true,
+    "description": "20 000 мА·ч и быстрая зарядка 22,5 Вт.",
+    "imageAlt": "Тёмный внешний аккумулятор с индикатором заряда",
+    "isPopular": false,
+    "specification": "Ёмкость 20 000 мА·ч"
+  },
+  {
+    "id": 5,
+    "title": "Механическая клавиатура KeyPro",
+    "category": "accessories",
+    "price": 6490,
+    "isAvailable": true,
+    "description": "Компактная раскладка 75 % и подсветка клавиш.",
+    "imageAlt": "Фиолетовая механическая клавиатура KeyPro",
+    "isPopular": false,
+    "specification": "Раскладка 75 %"
+  },
+  {
+    "id": 6,
+    "title": "Беспроводная мышь Glide",
+    "category": "accessories",
+    "price": 1990,
+    "isAvailable": true,
+    "description": "Тихие кнопки и сенсор 4000 DPI.",
+    "imageAlt": "Бирюзовая беспроводная мышь Glide",
+    "isPopular": false,
+    "specification": "Сенсор 4000 DPI"
+  },
+  {
+    "id": 7,
+    "title": "Веб-камера ClearView HD",
+    "category": "accessories",
+    "price": 3990,
+    "isAvailable": true,
+    "description": "Full HD, автофокус и два микрофона.",
+    "imageAlt": "Веб-камера ClearView HD на подставке",
+    "isPopular": false,
+    "specification": "Разрешение Full HD"
+  },
+  {
+    "id": 8,
+    "title": "USB-C хаб 7 в 1",
+    "category": "accessories",
+    "price": 2990,
+    "isAvailable": true,
+    "description": "HDMI 4K, три USB-A и кардридер.",
+    "imageAlt": "Серый USB-C хаб с семью разъёмами",
+    "isPopular": false,
+    "specification": "HDMI 4K"
+  },
+  {
+    "id": 9,
+    "title": "Фитнес-браслет Fit Band",
+    "category": "wearables",
+    "price": 2790,
+    "isAvailable": true,
+    "description": "Шаги, сон, пульс и 14 дней без подзарядки.",
+    "imageAlt": "Зелёный фитнес-браслет Fit Band",
+    "isPopular": false,
+    "specification": "До 14 дней работы"
+  }
+]
